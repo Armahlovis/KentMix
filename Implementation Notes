@@ -1,0 +1,88 @@
+1. Appears KentOverlapp cpp is wrong, it doent return the correct output affecting downstream
+
+2. Consider replacing with the original or rewriting. And so the c++ is a problem since it implemnets the overlapp.
+
+3. Scaleomega was wrong and the correct one is the gpt version
+
+4. currently running with the original overlap and scale omega bar.
+
+
+locations of functions:
+1. Table3.R
+contains KentMixSimK
+2. KentScaleMaxOmega
+3.
+
+2. Table 2.R
+run_overlap_experiment
+
+
+
+3. KentOverlap.R
+1. Attempted  optimized version
+
+4. AllRun.R
+  1. KentMixSimInit
+  2. fb_normalizer
+  3. fbq_cgf_setup
+  4. KentPairOverlap
+  5. KentScaleOverlap
+  5. fbq_tail_lr
+  6. KentPairSample
+  7. KentMixSim2
+  8. ValidateKentMixSim
+
+4. Tabl3 Improved.R
+ 1. ValidateKentMixSim
+ 2. .kent_match_target
+ 3. KentScaleMaxOmega
+ 4. KentScaleBarOmega ***
+ 5. KentMixSimK_n
+ 6. SimKentMixture
+
+5. GPR.R
+1. KentScaleBarOmega
+2.
+
+
+6. Tabl3 3.R
+
+ 1. KentMixSimK
+ 2. KenScaleMaxOmega uses  Calculate kent overlaps (defaults)
+
+7. Peformance.R
+1. Calculate kent overlaps
+2. Clustering algos
+
+
+8. Full  code pipeline.
+
+1. #fbq_cf_setup
+2. gauss_legendre
+
+
+
+Simulation notes
+1. currently trying if the isolated overlap pair from the cpp implementation helps. (all code+old overlap+KentScaleBarOmega(gpt))- (known problem is that it takes very long)
+
+2. I am trying KentScaleBomega migration into c++, I integrated into KentMixSimK, Stage 2 go pointed to the new function. I need to run kentMixSimK and KentScaleBomega.cpp
+
+3. keep gotting REALIZATION DISCARDED: Constraint evaluation failed at lower. so now going to modify the KentScaleBomega.cpp to show the actual error.done.
+
+4. KenScaleMaxOmega has two versions, one uses fast and another ue Caclulate_overlap.
+
+5. jUST saw the scaling is been done wrongly.
+
+6. C++ implementation seems to have been done wrongly-- testing scaleoverlaps
+
+7. first got my algo right.  it turn out the direction was wrong.
+
+
+order of flow
+1. mixsim
+2. ScalMaxOverbar
+2. kentAb
+3. calculate overlaps
+4. scalemax overlaps and elect and ancor pair
+5. scale bar overlap to enure the algo.
+
