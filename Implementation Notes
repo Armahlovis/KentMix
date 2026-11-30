@@ -22,7 +22,7 @@ run_overlap_experiment
 1. Attempted  optimized version
 
 4. AllRun.R
-  1. KentMixSimInit
+  1. KentMixSimInit -> generate clusters using orthonomal random point in s2
   2. fb_normalizer
   3. fbq_cgf_setup
   4. KentPairOverlap
